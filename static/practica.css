@@ -1,0 +1,121 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    display:flex;
+    min-height:100vh;
+    font-family:'Rajdhani', sans-serif;
+    background:#0b0f14;
+    color:#e6edf3;
+}
+
+.sidebar{
+    width:230px;
+    background:#11161c;
+    padding:30px 20px;
+    border-right:1px solid #222933;
+}
+
+.logo{
+    font-family:'Orbitron', sans-serif;
+    font-size:18px;
+    text-align:center;
+    margin-bottom:40px;
+    color:#7dd3fc;
+    letter-spacing:1px;
+}
+
+.sidebar a{
+    display:block;
+    text-decoration:none;
+    color:#9aa4af;
+    padding:12px 14px;
+    margin-bottom:6px;
+    border-radius:6px;
+    transition:.2s ease;
+}
+
+.sidebar a:hover{
+    background:#151b22;
+    color:#e6edf3;
+}
+
+.main{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+}
+
+.navbar{
+    padding:22px 40px;
+    border-bottom:1px solid #222933;
+    background:#0b0f14;
+}
+
+.navbar h1{
+    font-family:'Orbitron', sans-serif;
+    font-size:20px;
+    color:#e6edf3;
+    font-weight:500;
+}
+
+.content{
+    padding:50px 60px;
+    max-width:1000px;
+    width:100%;
+    margin:auto;
+}
+
+.card{
+    background:#151b22;
+    border-radius:12px;
+    padding:28px;
+    margin-bottom:24px;
+    border:1px solid #222933;
+
+    transition:.25s ease;
+}
+
+.card:hover{
+    transform:translateY(-3px);
+    border-color:#2a3440;
+}
+
+.card h2{
+    font-family:'Orbitron', sans-serif;
+    font-size:18px;
+    margin-bottom:10px;
+    color:#7dd3fc;
+}
+
+.card p{
+    color:#c9d1d9;
+    line-height:1.8;
+    font-size:16px;
+}
+
+.card img{
+    width:100%;
+    margin-top:18px;
+    border-radius:8px;
+    border:1px solid #222933;
+}
+
+.page-transition{
+    opacity:0;
+    transform:translateY(12px);
+    transition:.45s ease;
+}
+
+.page-transition.loaded{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.page-transition.fade-out{
+    opacity:0;
+    transform:translateY(-12px);
+}
